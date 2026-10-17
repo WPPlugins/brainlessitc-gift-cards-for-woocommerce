@@ -1,0 +1,384 @@
+/* BrainlessITC Gift Cards - frontend */
+
+.bitcgc-form {
+	--bitcgc-accent: var(--wp--preset--color--contrast, #1e1e1e);
+	--bitcgc-border: rgba(0, 0, 0, 0.15);
+	--bitcgc-radius: 10px;
+	display: block;
+	margin-bottom: 1.5em;
+}
+
+.bitcgc-form .bitcgc-field {
+	margin: 0 0 1em;
+	padding: 0;
+	border: 0;
+}
+
+.bitcgc-form .bitcgc-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.35em;
+	padding: 0;
+}
+
+.bitcgc-form .input-text {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.6em 0.75em;
+	border: 1px solid var(--bitcgc-border);
+	border-radius: 6px;
+	font: inherit;
+	background: #fff;
+	color: inherit;
+}
+
+.bitcgc-form textarea.input-text {
+	resize: vertical;
+	min-height: 5em;
+}
+
+.bitcgc-form .required {
+	text-decoration: none;
+	border: 0;
+	color: #b32d2e;
+}
+
+/* Amount pills */
+.bitcgc-amounts__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.bitcgc-amount {
+	position: relative;
+	cursor: pointer;
+	margin: 0;
+}
+
+.bitcgc-amount input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.bitcgc-amount__label {
+	display: inline-block;
+	box-sizing: border-box;
+	white-space: nowrap;
+	min-width: 4.5em;
+	padding: 0.55em 1em;
+	border: 1px solid var(--bitcgc-border);
+	border-radius: 999px;
+	text-align: center;
+	font-weight: 600;
+	transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.bitcgc-amount:hover .bitcgc-amount__label {
+	border-color: var(--bitcgc-accent);
+}
+
+.bitcgc-amount input:checked + .bitcgc-amount__label,
+.bitcgc-amount.is-selected .bitcgc-amount__label {
+	background: var(--bitcgc-accent);
+	border-color: var(--bitcgc-accent);
+	color: var(--wp--preset--color--base, #fff);
+}
+
+.bitcgc-amount__label .woocommerce-Price-amount,
+.bitcgc-amount__label bdi {
+	color: inherit;
+}
+
+.bitcgc-amount input:focus-visible + .bitcgc-amount__label {
+	outline: 2px solid var(--bitcgc-accent);
+	outline-offset: 2px;
+}
+
+.bitcgc-checkbox {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	cursor: pointer;
+}
+
+.bitcgc-counter {
+	display: block;
+	margin-top: 0.25em;
+	opacity: 0.7;
+	font-size: 0.85em;
+}
+
+.bitcgc-field-error {
+	color: #b32d2e;
+	font-size: 0.9em;
+	margin: 0.35em 0 0;
+}
+
+.bitcgc-form [aria-invalid="true"] {
+	border-color: #b32d2e;
+}
+
+.bitcgc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75em;
+	margin-top: 1.25em;
+}
+
+.bitcgc-actions .quantity {
+	margin: 0;
+}
+
+/* Live preview */
+.bitcgc-preview {
+	margin: 0 0 1.5em;
+	padding: 1em;
+	border: 1px solid var(--bitcgc-border);
+	border-radius: var(--bitcgc-radius);
+	background: rgba(0, 0, 0, 0.02);
+}
+
+.bitcgc-preview__card {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 16 / 9;
+	max-width: 420px;
+	border-radius: var(--bitcgc-radius);
+	background: linear-gradient(135deg, #2f2a6b 0%, #7f54b3 55%, #e3a6c9 100%);
+	color: #fff;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.bitcgc-preview__image {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.bitcgc-preview__card.has-image .bitcgc-preview__body {
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	column-gap: 1em;
+	padding: 0.55em 1em;
+	background: rgba(16, 16, 24, 0.66);
+}
+
+.bitcgc-preview__card.has-image .bitcgc-preview__amount {
+	order: 2;
+	font-size: 1.45em;
+}
+
+.bitcgc-preview__card.has-image .bitcgc-preview__label {
+	display: none;
+}
+
+.bitcgc-preview__body {
+	position: absolute;
+	inset: auto 0 0 0;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	padding: 1em 1.25em;
+}
+
+.bitcgc-preview__store {
+	font-size: 0.8em;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.9;
+}
+
+.bitcgc-preview__amount {
+	font-size: 2em;
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.bitcgc-preview__amount .woocommerce-Price-amount,
+.bitcgc-preview__amount bdi {
+	color: inherit;
+}
+
+.bitcgc-preview__label {
+	font-size: 0.85em;
+	opacity: 0.9;
+}
+
+.bitcgc-preview__note {
+	margin-top: 0.75em;
+	font-size: 0.9em;
+}
+
+.bitcgc-preview__note p {
+	margin: 0.15em 0;
+	word-break: break-word;
+}
+
+.bitcgc-preview__message {
+	font-style: italic;
+	white-space: pre-line;
+}
+
+/* Classic cart / checkout */
+.bitcgc-redeem {
+	margin: 0 0 1.5em;
+}
+
+.bitcgc-redeem--cart {
+	max-width: 32em;
+}
+
+.bitcgc-redeem__title {
+	font-weight: 600;
+	margin: 0 0 0.5em;
+}
+
+.bitcgc-redeem__form {
+	margin: 0.75em 0 0;
+}
+
+.bitcgc-redeem__form[hidden] {
+	display: none;
+}
+
+.bitcgc-redeem__label,
+.bitcgc-balance__label {
+	display: block;
+	margin-bottom: 0.35em;
+}
+
+.bitcgc-redeem__row,
+.bitcgc-balance__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.bitcgc-redeem__row .input-text,
+.bitcgc-balance__row .input-text {
+	flex: 1 1 14em;
+	min-width: 0;
+	padding: 0.6em 0.75em;
+	text-transform: uppercase;
+}
+
+.bitcgc-redeem__message,
+.bitcgc-balance__result {
+	display: block;
+	margin-top: 0.5em;
+}
+
+.bitcgc-redeem__message:empty,
+.bitcgc-balance__result:empty {
+	display: none;
+}
+
+.is-error.bitcgc-redeem__message,
+.is-error.bitcgc-balance__result {
+	color: #b32d2e;
+}
+
+.is-success.bitcgc-redeem__message,
+.is-success.bitcgc-balance__result {
+	color: #1a7f37;
+}
+
+.bitcgc-redeem__form.is-busy {
+	opacity: 0.6;
+}
+
+.bitcgc-applied-card .bitcgc-remove-card {
+	margin-left: 0.35em;
+	font-size: 0.85em;
+}
+
+/* Balance checker */
+.bitcgc-balance {
+	max-width: 36em;
+}
+
+.bitcgc-balance__title {
+	margin-top: 0;
+}
+
+/* Cart & Checkout blocks */
+.wc-block-components-totals-wrapper.bitcgc-block {
+	padding-left: 16px;
+	padding-right: 16px;
+}
+
+.wp-block-woocommerce-cart .wc-block-components-totals-wrapper.bitcgc-block {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.bitcgc-link-button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.bitcgc-link-button:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.bitcgc-block-label {
+	display: block;
+	margin-bottom: 0.35em;
+	font-size: 0.875em;
+}
+
+.bitcgc-block-row {
+	display: flex;
+	gap: 0.5em;
+}
+
+.bitcgc-block-input {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 0.6em 0.75em;
+	border: 1px solid rgba(0, 0, 0, 0.3);
+	border-radius: 4px;
+	font: inherit;
+	text-transform: uppercase;
+	background: #fff;
+	color: #2b2d2f;
+}
+
+.bitcgc-block-apply {
+	flex: 0 0 auto;
+}
+
+.bitcgc-block-error {
+	margin-top: 0.5em;
+	color: #cc1818;
+	font-size: 0.875em;
+}
+
+.bitcgc-totals-item .wc-block-components-totals-item__description {
+	font-size: 0.875em;
+}
+
+@media (max-width: 480px) {
+	.bitcgc-amount__label {
+		min-width: 4em;
+		padding: 0.5em 0.8em;
+	}
+
+	.bitcgc-preview__amount {
+		font-size: 1.6em;
+	}
+}

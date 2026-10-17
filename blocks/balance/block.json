@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "brainlessitc-gift-cards-for-woocommerce/balance",
+	"title": "Gift Card Balance",
+	"category": "woocommerce",
+	"icon": "tickets-alt",
+	"description": "Lets customers check the remaining balance of a gift card.",
+	"keywords": [ "gift card", "balance", "voucher" ],
+	"textdomain": "brainlessitc-gift-cards-for-woocommerce",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Check your gift card balance"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true },
+		"color": { "background": true, "text": true }
+	},
+	"editorScript": "bitcgc-balance-block-editor"
+}

@@ -1,0 +1,1085 @@
+# Copyright (C) 2026 BrainlessITC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BrainlessITC Gift Cards for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/brainlessitc-gift-cards-for-woocommerce\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-13 07:45:47+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: brainlessitc-gift-cards-for-woocommerce\n"
+
+#: assets/js/balance-block.js:22 src/Admin/Admin.php:83 src/Admin/Admin.php:166
+msgid "Settings"
+msgstr ""
+
+#: assets/js/balance-block.js:24
+msgid "Title"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:88
+msgid "The gift card could not be applied."
+msgstr ""
+
+#. translators: %s: gift card code
+#. translators: %s: masked gift card code
+#. translators: %s: masked code
+#: assets/js/blocks-checkout.js:99 src/Admin/CardScreen.php:211 src/Redemption/CartRedemption.php:363 src/Redemption/OrderRedemption.php:425
+#, php-format
+msgid "Gift card %s"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:113
+#, php-format
+msgid "Remove gift card %s"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:115 src/Admin/SettingsPage.php:239
+msgid "Remove"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:137
+msgid "Add a gift card"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:150 src/Product/Purchase.php:481 templates/balance-form.php:24 templates/cart/bitcgc-redeem-form.php:33
+msgid "Gift card code"
+msgid_plural "Gift card codes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/blocks-checkout.js:169
+msgid "Applying…"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:169
+msgid "Apply"
+msgstr ""
+
+#: blocks/balance/block.json
+msgctxt "block title"
+msgid "Gift Card Balance"
+msgstr ""
+
+#: blocks/balance/block.json
+msgctxt "block description"
+msgid "Lets customers check the remaining balance of a gift card."
+msgstr ""
+
+#: blocks/balance/block.json
+msgctxt "block keyword"
+msgid "gift card"
+msgstr ""
+
+#: blocks/balance/block.json
+msgctxt "block keyword"
+msgid "balance"
+msgstr ""
+
+#: blocks/balance/block.json
+msgctxt "block keyword"
+msgid "voucher"
+msgstr ""
+
+#: includes/upgrade-box.php:18
+msgid "Need more?"
+msgstr ""
+
+#: includes/upgrade-box.php:19
+msgid "BrainlessITC Gift Cards Pro is a separate plugin that adds custom amounts, scheduled delivery, card designs, PDF gift cards with QR codes, expiry dates and reminders, a gift card wallet in My Account, redemption rules, bulk generation with CSV import/export, refunds to gift cards and reports. Your gift cards and settings are kept when you switch."
+msgstr ""
+
+#: includes/upgrade-box.php:20
+msgid "Learn about BrainlessITC Gift Cards Pro"
+msgstr ""
+
+#: src/Admin/Admin.php:62 src/Admin/Admin.php:63 src/Admin/Admin.php:167 src/Admin/CardScreen.php:167 src/Admin/SettingsPage.php:24
+msgid "Gift Cards"
+msgstr ""
+
+#: src/Admin/Admin.php:72
+msgid "All Gift Cards"
+msgstr ""
+
+#: src/Admin/Admin.php:73 src/Admin/CardScreen.php:168 src/Admin/CardScreen.php:448
+msgid "Add Gift Card"
+msgstr ""
+
+#: src/Admin/Admin.php:83
+msgid "Gift Card Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:124
+msgid "Delete this gift card permanently? Its balance and history will be lost."
+msgstr ""
+
+#: src/Admin/Admin.php:125
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/Admin.php:126
+msgid "Choose gift card image"
+msgstr ""
+
+#: src/Admin/Admin.php:127
+msgid "Use this image"
+msgstr ""
+
+#: src/Admin/Admin.php:197
+msgid "BrainlessITC Gift Cards is ready."
+msgstr ""
+
+#: src/Admin/Admin.php:197
+msgid "Create your first gift card product to start selling gift cards."
+msgstr ""
+
+#: src/Admin/Admin.php:199
+msgid "Create a gift card product"
+msgstr ""
+
+#: src/Admin/Admin.php:200
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/Admin.php:212
+msgid "You are not allowed to create products."
+msgstr ""
+
+#: src/Admin/Admin.php:216
+msgid "Gift Card"
+msgstr ""
+
+#: src/Admin/Admin.php:218
+msgid "Give the gift of choice. Pick an amount, add a personal message and we will email the gift card to the recipient right after purchase."
+msgstr ""
+
+#: src/Admin/CardScreen.php:116
+msgid "Enabled by bulk action."
+msgstr ""
+
+#: src/Admin/CardScreen.php:118
+msgid "Disabled by bulk action."
+msgstr ""
+
+#: src/Admin/CardScreen.php:148
+msgid "Gift card not found"
+msgstr ""
+
+#: src/Admin/CardScreen.php:186
+msgid "Search gift cards"
+msgstr ""
+
+#: src/Admin/CardScreen.php:214
+msgid "Back to gift cards"
+msgstr ""
+
+#: src/Admin/CardScreen.php:222
+msgid "Copy"
+msgstr ""
+
+#: src/Admin/CardScreen.php:225 src/Admin/CardScreen.php:313 src/Admin/CardsListTable.php:68 src/Privacy.php:137
+msgid "Balance"
+msgstr ""
+
+#: src/Admin/CardScreen.php:226 src/Admin/CardScreen.php:455 src/Admin/CardsListTable.php:69 src/Privacy.php:133 templates/single-product/add-to-cart/bitcgc-gift-card.php:62
+msgid "Amount"
+msgstr ""
+
+#: src/Admin/CardScreen.php:227 src/Admin/CardScreen.php:284 src/Admin/CardsListTable.php:67
+msgid "Status"
+msgstr ""
+
+#: src/Admin/CardScreen.php:231
+msgid "Created:"
+msgstr ""
+
+#: src/Admin/CardScreen.php:235
+msgid "Order:"
+msgstr ""
+
+#: src/Admin/CardScreen.php:239
+msgid "Created manually"
+msgstr ""
+
+#: src/Admin/CardScreen.php:243
+msgid "Product:"
+msgstr ""
+
+#: src/Admin/CardScreen.php:246
+msgid "Email sent:"
+msgstr ""
+
+#: src/Admin/CardScreen.php:251
+msgid "Not sent by email"
+msgstr ""
+
+#: src/Admin/CardScreen.php:253
+msgid "Not yet"
+msgstr ""
+
+#: src/Admin/CardScreen.php:277
+msgid "Details"
+msgstr ""
+
+#: src/Admin/CardScreen.php:287 src/Card/Card.php:254
+msgid "Active"
+msgstr ""
+
+#: src/Admin/CardScreen.php:288 src/Card/Card.php:256 src/Card/CardRepository.php:678
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/CardScreen.php:290
+msgid "Disabled cards cannot be used at checkout."
+msgstr ""
+
+#: src/Admin/CardScreen.php:302
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/CardScreen.php:306
+msgid "History"
+msgstr ""
+
+#: src/Admin/CardScreen.php:310
+msgid "Date"
+msgstr ""
+
+#: src/Admin/CardScreen.php:311
+msgid "Event"
+msgstr ""
+
+#: src/Admin/CardScreen.php:312
+msgid "Change"
+msgstr ""
+
+#: src/Admin/CardScreen.php:314 src/Admin/CardsListTable.php:71
+msgid "Order"
+msgstr ""
+
+#: src/Admin/CardScreen.php:315 src/Card/CardRepository.php:679
+msgid "Note"
+msgstr ""
+
+#: src/Admin/CardScreen.php:356
+msgid "Adjust balance"
+msgstr ""
+
+#: src/Admin/CardScreen.php:361
+msgid "New balance"
+msgstr ""
+
+#: src/Admin/CardScreen.php:365
+msgid "Reason (shown in the history)"
+msgstr ""
+
+#: src/Admin/CardScreen.php:368
+msgid "Update balance"
+msgstr ""
+
+#: src/Admin/CardScreen.php:373 src/Admin/CardScreen.php:475
+msgid "Email"
+msgstr ""
+
+#. translators: %s: email address
+#: src/Admin/CardScreen.php:380
+#, php-format
+msgid "Send the gift card email to %s again."
+msgstr ""
+
+#: src/Admin/CardScreen.php:383
+msgid "Resend gift card email"
+msgstr ""
+
+#: src/Admin/CardScreen.php:397
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/CardScreen.php:401
+msgid "Deleting removes the card and its history. To stop the card from being used, disable it instead."
+msgstr ""
+
+#: src/Admin/CardScreen.php:402 src/Admin/CardsListTable.php:137
+msgid "Delete permanently"
+msgstr ""
+
+#: src/Admin/CardScreen.php:421 templates/single-product/add-to-cart/bitcgc-gift-card.php:112
+msgid "Recipient email"
+msgstr ""
+
+#: src/Admin/CardScreen.php:425 templates/single-product/add-to-cart/bitcgc-gift-card.php:125
+msgid "Recipient name"
+msgstr ""
+
+#: src/Admin/CardScreen.php:429
+msgid "From (sender name)"
+msgstr ""
+
+#: src/Admin/CardScreen.php:433 src/Privacy.php:149 src/Product/Purchase.php:381 templates/single-product/add-to-cart/bitcgc-gift-card.php:136
+msgid "Message"
+msgstr ""
+
+#: src/Admin/CardScreen.php:449
+msgid "Create a gift card manually, for example as a giveaway, a store credit or a replacement."
+msgstr ""
+
+#: src/Admin/CardScreen.php:459 src/Admin/CardsListTable.php:66 src/Privacy.php:129
+msgid "Code"
+msgstr ""
+
+#: src/Admin/CardScreen.php:462
+msgid "Leave empty to generate a secure random code. Custom codes need at least 6 letters or digits."
+msgstr ""
+
+#: src/Admin/CardScreen.php:476
+msgid "Email the gift card to the recipient now"
+msgstr ""
+
+#: src/Admin/CardScreen.php:479
+msgid "Create gift card"
+msgstr ""
+
+#: src/Admin/CardScreen.php:515
+msgid "You are not allowed to manage gift cards."
+msgstr ""
+
+#: src/Admin/CardScreen.php:561
+msgid "Created manually."
+msgstr ""
+
+#: src/Admin/CardScreen.php:605 src/Card/CardRepository.php:405 src/Card/CardRepository.php:427
+msgid "Gift card not found."
+msgstr ""
+
+#: src/Admin/CardScreen.php:616
+msgid "Changed by an administrator."
+msgstr ""
+
+#: src/Admin/CardScreen.php:643
+msgid "Adjusted by an administrator."
+msgstr ""
+
+#: src/Admin/CardScreen.php:682
+msgid "Gift card created."
+msgstr ""
+
+#: src/Admin/CardScreen.php:683
+msgid "Gift card created and emailed to the recipient."
+msgstr ""
+
+#: src/Admin/CardScreen.php:684
+msgid "Gift card created, but the email could not be sent."
+msgstr ""
+
+#: src/Admin/CardScreen.php:685
+msgid "Gift card saved."
+msgstr ""
+
+#: src/Admin/CardScreen.php:686
+msgid "Balance updated."
+msgstr ""
+
+#: src/Admin/CardScreen.php:687
+msgid "Please enter a valid balance (0 or more)."
+msgstr ""
+
+#: src/Admin/CardScreen.php:688
+msgid "The balance changed in the meantime. Please review it and try again."
+msgstr ""
+
+#: src/Admin/CardScreen.php:689
+msgid "Gift card email sent."
+msgstr ""
+
+#: src/Admin/CardScreen.php:690
+msgid "The email could not be sent. Check that the \"Gift card\" email is enabled in WooCommerce > Settings > Emails."
+msgstr ""
+
+#: src/Admin/CardScreen.php:691
+msgid "Gift card deleted."
+msgstr ""
+
+#: src/Admin/CardScreen.php:692 src/Frontend/Assets.php:45 src/Product/Purchase.php:215 src/Product/Purchase.php:221
+msgid "Please enter a valid recipient email address."
+msgstr ""
+
+#. translators: %d: number of gift cards
+#: src/Admin/CardScreen.php:694
+#, php-format
+msgid "%d gift card updated."
+msgid_plural "%d gift cards updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/CardScreen.php:700
+msgid "The gift card could not be created."
+msgstr ""
+
+#: src/Admin/CardsListTable.php:70 src/Privacy.php:141
+msgid "Recipient"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:72 src/Privacy.php:153
+msgid "Created"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:112
+msgid "All"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:135
+msgid "Enable"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:136
+msgid "Disable"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:177
+msgid "No gift cards found. Gift cards are created when customers buy a gift card product, or manually with \"Add Gift Card\"."
+msgstr ""
+
+#: src/Admin/CardsListTable.php:199
+msgid "View / edit"
+msgstr ""
+
+#: src/Admin/CardsListTable.php:260
+msgid "Manual"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:41
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:42 src/Admin/SettingsPage.php:143
+msgid "Redemption"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:43 src/Admin/SettingsPage.php:192
+msgid "Advanced"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:56 src/Privacy.php:63 src/Privacy.php:77 src/Privacy.php:125
+msgid "Gift cards"
+msgstr ""
+
+#. translators: 1: link to products, 2: link to email settings
+#: src/Admin/SettingsPage.php:60
+#, php-format
+msgid "Sell gift cards by creating a product of the type \"Gift card\" (%1$s). The email sent to recipients can be customized in %2$s."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:61
+msgid "Products > Add New"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:62
+msgid "Emails > Gift card"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:67
+msgid "Issue gift cards when the order is"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:72
+msgid "Codes are created and emailed when the purchase order reaches this status."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:74
+msgid "Processing (paid)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:75
+msgid "Completed"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:79
+msgid "Code prefix"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:84
+msgid "Optional. Letters and digits only, e.g. GIFT gives codes like GIFT-7KQ2-M9XA-T4PB-H3ZD."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:88
+msgid "Default amounts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:92
+msgid "Amounts pre-filled for new gift card products."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:95
+msgid "Message length"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:99
+msgid "Maximum characters of the personal message (0 = no limit)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:107
+msgid "Live preview"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:111
+msgid "Show a live preview of the gift card on the product page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Default gift card image"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:118
+msgid "Used in the preview and the email when the product has no image."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:121
+msgid "Show codes to the buyer"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:125
+msgid "Show the issued codes in the buyer’s order details and order emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:145
+msgid "Gift cards are applied after taxes and shipping, like a payment. Customers can combine several cards and keep the remaining balance for later. Use the \"Gift Card Balance\" block or the [bitcgc_balance] shortcode to let customers check their balance."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Gift card field"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:153
+msgid "Show on the cart page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:160
+msgid "Show on the checkout page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:164
+msgid "Buying gift cards"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:168
+msgid "Gift cards cannot be used to pay for other gift cards"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:171
+msgid "Remember code from email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:175
+msgid "The \"Shop now\" button in the gift card email fills in the code on the cart and checkout, so the recipient only has to click Apply"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:197
+msgid "Remove data on uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:201
+msgid "Delete all gift cards, their history and the settings when the plugin is deleted. Gift card products and orders are kept. Data is never removed while another copy of this plugin is installed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:238
+msgid "Choose image"
+msgstr ""
+
+#: src/Blocks/StoreApi.php:121
+msgid "Gift cards applied to the cart."
+msgstr ""
+
+#: src/Blocks/StoreApi.php:137
+msgid "Total paid with gift cards."
+msgstr ""
+
+#: src/Blocks/StoreApi.php:166
+msgid "Invalid gift card request."
+msgstr ""
+
+#: src/Card/Card.php:255
+msgid "Fully redeemed"
+msgstr ""
+
+#: src/Card/CardRepository.php:187
+msgid "The gift card amount must be greater than zero."
+msgstr ""
+
+#: src/Card/CardRepository.php:193
+msgid "Gift card codes must contain at least 6 letters or digits."
+msgstr ""
+
+#: src/Card/CardRepository.php:196
+msgid "A gift card with this code already exists."
+msgstr ""
+
+#: src/Card/CardRepository.php:240
+msgid "The gift card could not be saved."
+msgstr ""
+
+#: src/Card/CardRepository.php:356 src/Card/CardRepository.php:399
+msgid "Invalid amount."
+msgstr ""
+
+#: src/Card/CardRepository.php:360 src/Card/CardRepository.php:377
+msgid "The gift card balance is not sufficient or the card can no longer be used."
+msgstr ""
+
+#: src/Card/CardRepository.php:439
+msgid "The balance changed in the meantime. Please reload and try again."
+msgstr ""
+
+#: src/Card/CardRepository.php:671
+msgid "Issued"
+msgstr ""
+
+#: src/Card/CardRepository.php:672
+msgid "Used for order"
+msgstr ""
+
+#: src/Card/CardRepository.php:673
+msgid "Returned from order"
+msgstr ""
+
+#: src/Card/CardRepository.php:674
+msgid "Balance adjusted"
+msgstr ""
+
+#: src/Card/CardRepository.php:675
+msgid "Refund added"
+msgstr ""
+
+#: src/Card/CardRepository.php:676
+msgid "Funds added"
+msgstr ""
+
+#: src/Card/CardRepository.php:677
+msgid "Enabled"
+msgstr ""
+
+#. translators: %s: email address
+#: src/Emails/Emails.php:113
+#, php-format
+msgid "Gift card email resent to %s."
+msgstr ""
+
+#: src/Emails/Emails.php:113
+#, php-format
+msgid "Gift card email sent to %s."
+msgstr ""
+
+#: src/Emails/Emails.php:161
+msgid "Happy birthday! Treat yourself to something nice."
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:32 src/Product/ProductType.php:51 src/Product/ProductType.php:82 src/Redemption/CartRedemption.php:366 templates/emails/bitcgc-gift-card.php:49 templates/single-product/add-to-cart/bitcgc-gift-card.php:50
+msgid "Gift card"
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:33
+msgid "Sent to the recipient of a gift card with its code, amount and personal message."
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:52
+msgid "{sender_name} sent you a {amount} gift card"
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:61
+msgid "You received a gift card!"
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:70
+msgid "Enter the code at checkout to pay with your gift card. Any remaining balance stays on the card for your next order."
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:192
+msgid "Copy to purchaser"
+msgstr ""
+
+#: src/Emails/GiftCardEmail.php:194
+msgid "Send a blind copy (Bcc) of the gift card email to the person who bought it"
+msgstr ""
+
+#: src/Frontend/Assets.php:41
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Frontend/Assets.php:42 src/Frontend/BalanceChecker.php:120 src/Redemption/CartRedemption.php:162
+msgid "Please enter a gift card code."
+msgstr ""
+
+#. translators: %d: number of characters left
+#: src/Frontend/Assets.php:44
+#, php-format
+msgid "%d characters left"
+msgstr ""
+
+#: src/Frontend/Assets.php:46
+msgid "Your gift card code is filled in. Click \"Apply gift card\" to use it."
+msgstr ""
+
+#: src/Frontend/BalanceChecker.php:80
+msgid "Check your gift card balance"
+msgstr ""
+
+#: src/Frontend/BalanceChecker.php:126 src/Redemption/CartRedemption.php:165
+msgid "Too many invalid attempts. Please try again later."
+msgstr ""
+
+#: src/Frontend/BalanceChecker.php:135 src/Redemption/CartRedemption.php:131
+msgid "This gift card code is not valid."
+msgstr ""
+
+#. translators: 1: masked code, 2: balance
+#: src/Frontend/BalanceChecker.php:141
+#, php-format
+msgid "Gift card %1$s has a balance of %2$s."
+msgstr ""
+
+#. translators: %s: masked code
+#: src/Frontend/BalanceChecker.php:144
+#, php-format
+msgid "Gift card %s is not active."
+msgstr ""
+
+#. translators: %s: masked code
+#: src/Frontend/BalanceChecker.php:147
+#, php-format
+msgid "Gift card %s can no longer be used."
+msgstr ""
+
+#: src/Frontend/BalanceChecker.php:170 src/Product/Purchase.php:188 src/Redemption/CartRedemption.php:391 src/Redemption/CartRedemption.php:418
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#. translators: %s: order number
+#: src/Orders/Issuer.php:146
+#, php-format
+msgid "Purchased with order #%s"
+msgstr ""
+
+#. translators: %s: error message
+#: src/Orders/Issuer.php:163
+#, php-format
+msgid "Gift card could not be created: %s"
+msgstr ""
+
+#. translators: 1: masked code, 2: amount, 3: recipient email
+#: src/Orders/Issuer.php:177
+#, php-format
+msgid "Gift card %1$s (%2$s) issued for %3$s."
+msgstr ""
+
+#: src/Orders/Issuer.php:180
+msgid "no email"
+msgstr ""
+
+#. translators: %s: order status
+#: src/Orders/Issuer.php:215
+#, php-format
+msgid "Purchase order changed to %s."
+msgstr ""
+
+#. translators: 1: masked code, 2: balance
+#: src/Orders/Issuer.php:221
+#, php-format
+msgid "Gift card %1$s was disabled but had already been partly used (remaining balance %2$s)."
+msgstr ""
+
+#: src/Orders/Issuer.php:228
+msgid "Purchase order restored."
+msgstr ""
+
+#: src/Orders/Issuer.php:245
+msgid "Issue missing gift cards"
+msgstr ""
+
+#: src/Orders/Issuer.php:261
+msgid "All gift cards of this order were already issued."
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: src/Plugin.php:112
+#, php-format
+msgid "BrainlessITC Gift Cards requires WooCommerce %s or newer to be installed and active."
+msgstr ""
+
+#: src/Privacy.php:51
+msgid "When you buy a gift card we store the recipient’s name and email address, your name and email address and your personal message, to deliver the gift card and to show its balance. When you receive a gift card, the same data is stored together with the card’s balance and its usage history. This data is kept as long as the gift card exists, as part of our sales records."
+msgstr ""
+
+#: src/Privacy.php:52
+msgid "BrainlessITC Gift Cards"
+msgstr ""
+
+#: src/Privacy.php:145
+msgid "Sender"
+msgstr ""
+
+#: src/Privacy.php:201
+msgid "Gift card names, emails and messages were anonymized; balances were kept."
+msgstr ""
+
+#: src/Product/GiftCardProduct.php:138
+msgid "Choose amount"
+msgstr ""
+
+#: src/Product/GiftCardProduct.php:138
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: product name
+#: src/Product/GiftCardProduct.php:149
+#, php-format
+msgid "Choose an amount for &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: src/Product/ProductType.php:113
+#, php-format
+msgid "Amounts (%s)"
+msgstr ""
+
+#: src/Product/ProductType.php:118
+msgid "Comma separated gift card amounts the customer can choose from, e.g. 25, 50, 100."
+msgstr ""
+
+#: src/Product/ProductType.php:123
+msgid "Gift cards are virtual: the recipient receives the code by email when the order is paid. The lowest amount is used as the product price for sorting and filters."
+msgstr ""
+
+#: src/Product/Purchase.php:184 src/Product/Purchase.php:501
+msgid "Please choose the gift card amount and recipient on the product page."
+msgstr ""
+
+#: src/Product/Purchase.php:210
+msgid "Please choose one of the available amounts."
+msgstr ""
+
+#: src/Product/Purchase.php:219
+msgid "Please enter the recipient’s email address."
+msgstr ""
+
+#. translators: %d: maximum number of characters
+#: src/Product/Purchase.php:228
+#, php-format
+msgid "The message can be at most %d characters long."
+msgstr ""
+
+#: src/Product/Purchase.php:231
+msgid "Names can be at most 100 characters long."
+msgstr ""
+
+#: src/Product/Purchase.php:364 src/Product/Purchase.php:369
+msgid "To"
+msgstr ""
+
+#: src/Product/Purchase.php:365
+msgid "Me (sent to my billing email)"
+msgstr ""
+
+#: src/Product/Purchase.php:375
+msgid "From"
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:134
+msgid "This gift card is not active."
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:137
+msgid "This gift card has no remaining balance."
+msgstr ""
+
+#. translators: %s: currency code
+#: src/Redemption/CartRedemption.php:141
+#, php-format
+msgid "This gift card can only be used for payments in %s."
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:190
+msgid "This gift card is already applied."
+msgstr ""
+
+#. translators: %d: maximum number of gift cards
+#: src/Redemption/CartRedemption.php:201
+#, php-format
+msgid "You can use up to %d gift cards per order."
+msgstr ""
+
+#. translators: 1: masked code, 2: reason
+#: src/Redemption/CartRedemption.php:296
+#, php-format
+msgid "Gift card %1$s was removed: %2$s"
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:368
+msgid "[Remove]"
+msgstr ""
+
+#. translators: 1: masked code, 2: amount applied, 3: card balance
+#: src/Redemption/CartRedemption.php:404
+#, php-format
+msgid "Gift card %1$s applied: %2$s of %3$s will be used for this order."
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:423 src/Redemption/CartRedemption.php:452
+msgid "Gift card removed."
+msgstr ""
+
+#: src/Redemption/CartRedemption.php:442
+msgid "Gift card applied."
+msgstr ""
+
+#: src/Redemption/OrderRedemption.php:216
+msgid "This order is being updated. Please try again in a moment."
+msgstr ""
+
+#. translators: %s: order number
+#: src/Redemption/OrderRedemption.php:230
+#, php-format
+msgid "Returned from order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: src/Redemption/OrderRedemption.php:246
+#, php-format
+msgid "Used for order #%s"
+msgstr ""
+
+#. translators: %s: masked code
+#: src/Redemption/OrderRedemption.php:253
+#, php-format
+msgid "The balance of gift card %s changed. Please review your order and try again."
+msgstr ""
+
+#. translators: %s: order number
+#: src/Redemption/OrderRedemption.php:266
+#, php-format
+msgid "Checkout of order #%s failed"
+msgstr ""
+
+#. translators: 1: amount, 2: masked code
+#: src/Redemption/OrderRedemption.php:315
+#, php-format
+msgid "%1$s paid with gift card %2$s."
+msgstr ""
+
+#. translators: 1: amount, 2: masked code
+#: src/Redemption/OrderRedemption.php:317
+#, php-format
+msgid "%1$s returned to gift card %2$s."
+msgstr ""
+
+#: src/Redemption/OrderRedemption.php:340
+msgid "The gift card balance could not be taken again because the card no longer has enough funds. Please collect the difference."
+msgstr ""
+
+#: src/Redemption/OrderRedemption.php:373
+msgid "The gift card balance could not be taken again because the card no longer has enough funds."
+msgstr ""
+
+#. translators: %s: masked code
+#: src/Redemption/OrderRedemption.php:396
+#, php-format
+msgid "Gift card %s:"
+msgstr ""
+
+#: src/Redemption/OrderRedemption.php:426
+msgid "returned to card"
+msgstr ""
+
+#: templates/balance-form.php:26 templates/cart/bitcgc-redeem-form.php:35
+msgid "XXXX-XXXX-XXXX-XXXX"
+msgstr ""
+
+#: templates/balance-form.php:27
+msgid "Check balance"
+msgstr ""
+
+#: templates/cart/bitcgc-redeem-form.php:23 templates/cart/bitcgc-redeem-form.php:29
+msgid "Have a gift card?"
+msgstr ""
+
+#: templates/cart/bitcgc-redeem-form.php:23
+msgid "Click here to enter your code"
+msgstr ""
+
+#: templates/cart/bitcgc-redeem-form.php:36
+msgid "Apply gift card"
+msgstr ""
+
+#. translators: %s: recipient name
+#: templates/emails/bitcgc-gift-card.php:32
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/bitcgc-gift-card.php:34
+msgid "Hi there,"
+msgstr ""
+
+#. translators: 1: sender name, 2: amount, 3: store name
+#: templates/emails/bitcgc-gift-card.php:41
+#, php-format
+msgid "%1$s sent you a <strong>%2$s</strong> gift card for %3$s."
+msgstr ""
+
+#: templates/emails/bitcgc-gift-card.php:55
+msgid "Gift card value"
+msgstr ""
+
+#: templates/emails/bitcgc-gift-card.php:57
+msgid "Your code"
+msgstr ""
+
+#: templates/emails/bitcgc-gift-card.php:80
+msgid "Shop now"
+msgstr ""
+
+#. translators: 1: sender name, 2: amount, 3: store name
+#: templates/emails/plain/bitcgc-gift-card.php:26
+#, php-format
+msgid "%1$s sent you a %2$s gift card for %3$s."
+msgstr ""
+
+#. translators: %s: gift card code
+#: templates/emails/plain/bitcgc-gift-card.php:29
+#, php-format
+msgid "Your code: %s"
+msgstr ""
+
+#. translators: %s: URL
+#: templates/emails/plain/bitcgc-gift-card.php:46
+#, php-format
+msgid "Shop now: %s"
+msgstr ""
+
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:54
+msgid "To:"
+msgstr ""
+
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:55
+msgid "From:"
+msgstr ""
+
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:62 templates/single-product/add-to-cart/bitcgc-gift-card.php:112
+msgid "required"
+msgstr ""
+
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:104
+msgid "This gift card is for me"
+msgstr ""
+
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:131
+msgid "Your name"
+msgstr ""
+
+#. translators: %d: maximum number of characters
+#: templates/single-product/add-to-cart/bitcgc-gift-card.php:142
+#, php-format
+msgid "Up to %d characters"
+msgstr ""
