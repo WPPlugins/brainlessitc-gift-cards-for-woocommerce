@@ -54,7 +54,7 @@ if ( ! function_exists( 'bitcgc_fs' ) ) {
 				'has_paid_plans'      => true,
 				'is_org_compliant'    => true,
 				'trial'               => array(
-					'days'               => 14,
+					'days'               => 7,
 					'is_require_payment' => false,
 				),
 				'menu'                => array(

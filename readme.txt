@@ -4,7 +4,7 @@ Tags: gift card, gift cards, gift voucher, store credit, woocommerce
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -141,10 +141,16 @@ The plugin does not use any other external service.
 
 == Changelog ==
 
+= 1.0.1 =
+* Changed: the free trial of the Pro version is now 7 days (refund policy unchanged: 14 days).
+
 = 1.0.0 =
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Pro trial is now 7 days. No functional changes.
 
 = 1.0.0 =
 Initial release.
