@@ -73,10 +73,11 @@ class ProductType {
 		if ( isset( $tabs['shipping']['class'] ) && is_array( $tabs['shipping']['class'] ) ) {
 			$tabs['shipping']['class'][] = 'hide_if_' . GiftCardProduct::TYPE;
 		}
-		foreach ( array( 'general', 'inventory' ) as $tab ) {
-			if ( isset( $tabs[ $tab ]['class'] ) && is_array( $tabs[ $tab ]['class'] ) ) {
-				$tabs[ $tab ]['class'][] = 'show_if_' . GiftCardProduct::TYPE;
-			}
+		// Inventory is limited to listed types, so add ours. Never add a show_if_ class to
+		// General: it is shown for all types, and the class would hide it (and the price
+		// fields) for simple, variable and external products.
+		if ( isset( $tabs['inventory']['class'] ) && is_array( $tabs['inventory']['class'] ) ) {
+			$tabs['inventory']['class'][] = 'show_if_' . GiftCardProduct::TYPE;
 		}
 		$tabs['bitcgc_gift_card'] = array(
 			'label'    => __( 'Gift card', 'brainlessitc-gift-cards-for-woocommerce' ),

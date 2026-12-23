@@ -1,18 +1,18 @@
-=== BrainlessITC Gift Cards for WooCommerce ===
+=== Gift Cards, Gift Certificates & Store Credit for WooCommerce – BrainlessITC ===
 Contributors: brainlessitc
-Tags: gift card, gift cards, gift voucher, store credit, woocommerce
+Tags: gift card, gift cards, gift certificates, gift voucher, store credit
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Sell digital gift cards in WooCommerce. Customers pick an amount and add a message; recipients redeem the code at checkout and keep the balance.
+Sell gift cards, gift certificates and vouchers in WooCommerce. Recipients get the code by email and redeem the balance at checkout. Blocks ready.
 
 == Description ==
 
-**BrainlessITC Gift Cards for WooCommerce** lets you sell digital gift cards in minutes. Customers choose an amount, write a personal message and the recipient receives a beautiful email with a unique code. The code is redeemed on the cart or checkout page, any remaining balance stays on the card for the next order.
+**BrainlessITC Gift Cards for WooCommerce** lets you sell digital gift cards, gift certificates and gift vouchers in minutes, for birthdays, holidays or as store credit. Customers choose an amount, write a personal message and the recipient receives a beautiful email with a unique code. The code is redeemed on the cart or checkout page, any remaining balance stays on the card for the next order.
 
 Gift cards work like a payment, not like a coupon: they are applied after taxes and shipping, so your tax reports stay correct.
 
@@ -141,6 +141,9 @@ The plugin does not use any other external service.
 
 == Changelog ==
 
+= 1.0.2 =
+* Fixed: the General tab (with the price fields) was hidden in the product editor for simple, variable and external products while the plugin was active.
+
 = 1.0.1 =
 * Changed: the free trial of the Pro version is now 7 days (refund policy unchanged: 14 days).
 
@@ -148,6 +151,9 @@ The plugin does not use any other external service.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Fixes missing price fields when editing simple, variable and external products. Update recommended.
 
 = 1.0.1 =
 Pro trial is now 7 days. No functional changes.

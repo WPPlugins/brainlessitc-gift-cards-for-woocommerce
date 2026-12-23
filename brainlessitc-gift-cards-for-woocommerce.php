@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:          BrainlessITC Gift Cards for WooCommerce
+ * Plugin Name:          Gift Cards, Gift Certificates & Store Credit for WooCommerce – BrainlessITC
  * Plugin URI:           https://brainlessitc.github.io/wpplugins/brainlessitc-gift-cards-for-woocommerce/
  * Description:          Sell digital gift cards in your store. Customers pick an amount, add a personal message and the recipient gets the code by email. Gift cards can be redeemed on the classic and block cart and checkout, with partial balances.
- * Version:              1.0.1
+ * Version:              1.0.2
  * Author:               BrainlessITC
  * Author URI:           https://brainlessitc.github.io/
  * License:              GPL-2.0-or-later
@@ -34,7 +34,7 @@ if ( defined( 'BITCGC_FILE' ) ) {
 	return;
 }
 
-define( 'BITCGC_VERSION', '1.0.1' );
+define( 'BITCGC_VERSION', '1.0.2' );
 define( 'BITCGC_DB_VERSION', '1.0.0' );
 define( 'BITCGC_FILE', __FILE__ );
 define( 'BITCGC_PATH', plugin_dir_path( __FILE__ ) );
